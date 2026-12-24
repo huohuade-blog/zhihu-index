@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src https:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; object-src &#x27;none&#x27;; frame-src &#x27;none&#x27;"><meta name="referrer" content="no-referrer">
+<title>提升大模型审美得靠人类把关</title><link rel="stylesheet" href="../../style.css"><link rel="canonical" href="https://www.zhihu.com/pin/2111039493105112683">
+<meta name="description" content="传统的大模型都有从分布中高频部分采样的倾向，所以会有强烈的模板感，主要是传统的训练数据，大多数是网络数据，很多内容都是重复的模板化的内容。所以 SFT 之后，大模型都倾向于生成模板化的内容。 为了提高大模型的审美。必须摆脱这种模板化的内容。经过我一番深入调研。Anthropic 的做法很可能是这样的。他们很多高审美的数"></head>
+<body><nav><a href="../../?type=pin">← 返回想法索引</a></nav>
+<header><h1>提升大模型审美得靠人类把关</h1><p class="muted">momo · 发布：<time>2026-12-01T10:24:14+08:00</time></p>
+<p><a href="https://www.zhihu.com/pin/2111039493105112683" rel="noopener noreferrer">查看知乎原文</a></p></header>
+<article><div><p>传统的大模型都有从分布中高频部分采样的倾向，所以会有强烈的模板感，主要是传统的训练数据，大多数是网络数据，很多内容都是重复的模板化的内容。所以 SFT 之后，大模型都倾向于生成模板化的内容。</p><p>为了提高大模型的审美。必须摆脱这种模板化的内容。经过我一番深入调研。Anthropic 的做法很可能是这样的。他们很多高审美的数据大概率是人类生成的，或者说是人类辅助生成的，以及或者说是 Human in the loop 生成的，至少是半自动，而不是全自动。人类在为审美判定方面依旧有着不可替代的作用。</p><p>大家多久没听到 RLHF 了？因为 RLHF 已经不够了。没办法把分布带到审美最佳的位置。所以现在的做法是这样的，收集一批人类需求。用当前的模型跑一批结果。然后根据规则，人类来一一评判，如果有很强的 VLM，也可以用 VLM 辅助。生成批评之后，让模型生成第二轮，如此反复迭代。直到最终达到审美极佳的版本。</p><p>然后把最终版的数据，拿来训练模型，这样下一代模型，则会倾向于生成审美极佳的作品，摆脱模板。还真是有多少人工就有多少智能。</p><p>#大模型 #生成模型 #避免模板感 #科技趋势 </p></div></article>
+<footer>抓取时间：2026-12-24T10:42:13.000Z。外链媒体由原站提供，可能失效。</footer></body></html>

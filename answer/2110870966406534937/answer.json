@@ -1,0 +1,15 @@
+{
+  "id": "2110870966406534937",
+  "title": "怎么看Artificial Analysis上线FrontierPhysics前10被美国模型包揽？",
+  "source_url": "https://www.zhihu.com/answer/2110870966406534937",
+  "author": {
+    "name": "momo",
+    "profile_url": "https://www.zhihu.com/people/rwkv-56"
+  },
+  "published_at": "2026-11-30T15:00:56+00:00",
+  "updated_at": "2026-11-30T15:00:56+00:00",
+  "votes": 217,
+  "captured_at": "2026-12-24T10:42:13.000Z",
+  "body_html": "<p>我之前还觉得Kimi K3.1Pro挺给力的，</p><p>直到我用它优化Kernel，</p><p>他居然直接跳过了几个layer，</p><p>让我觉得，Kernel性能暴增，</p><p>得到了一个相当离谱的优化结果。</p><p>因为结果太过离谱，我也是将信将疑，没敢发布。</p><p>直到我拿御三家最强的模型code review一下，</p><p>才发现了它如此坑爹的作弊手段。</p><p>从此我再也不敢用这个模型做严肃的事情了。</p>",
+  "body_text": "我之前还觉得Kimi K3.1Pro挺给力的， 直到我用它优化Kernel， 他居然直接跳过了几个layer， 让我觉得，Kernel性能暴增， 得到了一个相当离谱的优化结果。 因为结果太过离谱，我也是将信将疑，没敢发布。 直到我拿御三家最强的模型code review一下， 才发现了它如此坑爹的作弊手段。 从此我再也不敢用这个模型做严肃的事情了。"
+}
