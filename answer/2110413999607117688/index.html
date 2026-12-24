@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src https: http:; media-src https: http:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; object-src &#x27;none&#x27;; frame-src &#x27;none&#x27;"><meta name="referrer" content="no-referrer">
+<title>为什么英伟达认为Training≈Prefill华为却把Training和Decode放一起，谁错了？</title><link rel="stylesheet" href="../../style.css"><link rel="canonical" href="https://www.zhihu.com/answer/2110413999607117688">
+<meta name="description" content="预训练阶段和 SFT，包括中训练，应该都是更接近 Prefill。都只有一次前向 Forward。所有 Token 都要参与计算。所以计算量是很大的。 Decode 阶段，最朴素设定下，可以认为一次只有一个 Token 计算。KV cache 那些都是算好的，不用再算。那么影响速度的就是带宽了。因为 FLOPS 总是够"></head>
+<body><nav><a href="../../index.html">← 返回索引</a></nav>
+<header><h1>为什么英伟达认为Training≈Prefill华为却把Training和Decode放一起，谁错了？</h1><p class="muted">momo · 发布：<time>2026-11-29T08:45:07+00:00</time> · 更新：2026-11-29T08:45:07+00:00</p>
+<p><a href="https://www.zhihu.com/answer/2110413999607117688" rel="noopener noreferrer">查看知乎原文</a></p></header>
+<article><p>预训练阶段和 SFT，包括中训练，应该都是更接近 Prefill。都只有一次前向 Forward。所有 Token 都要参与计算。所以计算量是很大的。</p><p>Decode 阶段，最朴素设定下，可以认为一次只有一个 Token 计算。KV cache 那些都是算好的，不用再算。那么影响速度的就是带宽了。因为 FLOPS 总是够用的（当然也有例外，比如说你前面的序列长度已经超过 100 万了，那么这个时候哪怕是对一个 Token 的计算量也是很大的）</p><p>当然还有一种情况也可以算作训练，就是强化学习训练。这个过程需要大量的 decoding。耗时程度远超 prefill。对于强化学习训练，倒是可以说，把 decoding 和 training 放一起。</p><p>这么一说，不如这样改名了。950PR 应该改名叫 950PreTrain，950DT 改名叫 950PostTrain。简直完美</p></article>
+<footer>抓取时间：2026-12-24T10:42:13.000Z。外链媒体由原站提供，可能失效。</footer></body></html>

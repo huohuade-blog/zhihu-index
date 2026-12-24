@@ -1,0 +1,15 @@
+{
+  "id": "2110837120634045579",
+  "title": "又是一些碎碎念",
+  "source_url": "https://zhuanlan.zhihu.com/p/2110837120634045579",
+  "author": {
+    "name": "momo",
+    "profile_url": "https://www.zhihu.com/people/rwkv-56"
+  },
+  "published_at": "2026-11-30T12:47:52+00:00",
+  "updated_at": "2026-11-30T12:47:52+00:00",
+  "votes": 14,
+  "captured_at": "2026-12-24T10:42:13.000Z",
+  "body_html": "<p>1. 我最近感觉，这个 SSD 可能是比高低搭配更好的技术方案。这 SSD 多了呀，这缓存命中率才能上去。缓存命中率上去了，这个成本自然就降下来了。现在这高低搭配的模式，我发现一个巨大的问题，就是大模型一套缓存，小模型一套缓存，缓存利用率不高，相反还更贵。真像 Deepseek 一样把缓存命中率干到 95% 以上，一个大模型说不定是性价比最高的。</p><p>2. 大模型因为预训练的缘故，当读完一段上下文之后，它其实脑子里最想的还是怎么预测下一个词呢。这个时候就需要 thinking，thinking 的目的主要是让大模型换换脑子。把大模型的脑子引导到更贴近任务的方向上去。这样任务才能做得更好。</p><p>3. From this work, my conviction is that the space of interesting harness combinations doesn't shrink as models improve. Instead, it moves, and the interesting work for AI engineers is to keep finding the next novel combination.   这是A\\的博客说的。结合我前几天说的Tool Scaling Failure，有些东西就越来越清晰。至少对于克劳德的工作人员而言，他们也知道，只有某些combination是好的。很多时候，大家真正的工作是寻找好的combination。而不是任意的东西组合在一起都能work的很好。</p>",
+  "body_text": "1. 我最近感觉，这个 SSD 可能是比高低搭配更好的技术方案。这 SSD 多了呀，这缓存命中率才能上去。缓存命中率上去了，这个成本自然就降下来了。现在这高低搭配的模式，我发现一个巨大的问题，就是大模型一套缓存，小模型一套缓存，缓存利用率不高，相反还更贵。真像 Deepseek 一样把缓存命中率干到 95% 以上，一个大模型说不定是性价比最高的。 2. 大模型因为预训练的缘故，当读完一段上下文之后，它其实脑子里最想的还是怎么预测下一个词呢。这个时候就需要 thinking，thinking 的目的主要是让大模型换换脑子。把大模型的脑子引导到更贴近任务的方向上去。这样任务才能做得更好。 3. From this work, my conviction is that the space of interesting harness combinations doesn't shrink as models improve. Instead, it moves, and the interesting work for AI engineers is to keep finding the next novel combination. 这是A\\的博客说的。结合我前几天说的Tool Scaling Failure，有些东西就越来越清晰。至少对于克劳德的工作人员而言，他们也知道，只有某些combination是好的。很多时候，大家真正的工作是寻找好的combination。而不是任意的东西组合在一起都能work的很好。"
+}

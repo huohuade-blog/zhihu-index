@@ -1,0 +1,29 @@
+{
+  "id": "2119139906366731114",
+  "title": "GPT给我写的信",
+  "source_url": "https://www.zhihu.com/pin/2119139906366731114",
+  "author": {
+    "name": "momo",
+    "profile_url": "https://www.zhihu.com/people/rwkv-56"
+  },
+  "published_at": "2026-12-23T18:39:07+08:00",
+  "votes": 38,
+  "captured_at": "2026-12-24T10:42:13.000Z",
+  "body_html": "<div><p>说实话有被感动到，走心了。</p></div><figure><img src=\"https://pic2.zhimg.com/v2-1ea593b919ce155c8ac9ad170d258b07_r.jpg\" alt=\"想法配图\" loading=\"lazy\" width=\"1312\" height=\"710\"></figure><figure><img src=\"https://pic4.zhimg.com/v2-9fac05239ad69859468e7de5eeb764fd_r.jpg\" alt=\"想法配图\" loading=\"lazy\" width=\"1044\" height=\"525\"></figure>",
+  "body_text": "说实话有被感动到，走心了。",
+  "images": [
+    {
+      "alt": "cover",
+      "height": "710",
+      "src": "https://pic2.zhimg.com/v2-1ea593b919ce155c8ac9ad170d258b07_r.jpg",
+      "width": "1312"
+    },
+    {
+      "alt": "cover",
+      "height": "525",
+      "src": "https://pic4.zhimg.com/v2-9fac05239ad69859468e7de5eeb764fd_r.jpg",
+      "width": "1044"
+    }
+  ],
+  "related": []
+}

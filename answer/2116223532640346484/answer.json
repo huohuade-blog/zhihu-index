@@ -1,0 +1,15 @@
+{
+  "id": "2116223532640346484",
+  "title": "「Data & Infra 驱动的 Scaling 」VS「架构算法创新」，你更看好谁的长期潜力？",
+  "source_url": "https://www.zhihu.com/answer/2116223532640346484",
+  "author": {
+    "name": "momo",
+    "profile_url": "https://www.zhihu.com/people/rwkv-56"
+  },
+  "published_at": "2026-12-15T09:30:07+00:00",
+  "updated_at": "2026-12-15T09:30:07+00:00",
+  "votes": 56,
+  "captured_at": "2026-12-24T10:42:13.000Z",
+  "body_html": "<p>可以看一下我的这个视频，实际上已经有人做过非常全面的消融实验，研究了过去 6 年提出的架构改进。结论是真正涨点的只有细粒度 MoE 和 RWKV 为代表的线性注意力。</p><p>【GPT-3之后的架构改动，哪些真正有价值？ (Blog Explained)-哔哩哔哩】 <a href=\"https://link.zhihu.com/?target=https%3A//b23.tv/wCm1VDN\" rel=\"noopener noreferrer\"><span>https://</span><span>b23.tv/wCm1VDN</span><span></span></a></p>",
+  "body_text": "可以看一下我的这个视频，实际上已经有人做过非常全面的消融实验，研究了过去 6 年提出的架构改进。结论是真正涨点的只有细粒度 MoE 和 RWKV 为代表的线性注意力。 【GPT-3之后的架构改动，哪些真正有价值？ (Blog Explained)-哔哩哔哩】 https://b23.tv/wCm1VDN"
+}
